@@ -1,8 +1,8 @@
 name: Daily Meta Ad Scan
 
 on:
-  #schedule:
-    #- cron: '0 8 * * *'  # 8:00 AM UTC daily
+  schedule:
+    - cron: '0 8 * * *'  # 8:00 AM UTC daily
   workflow_dispatch:      # Lets you click "Run workflow" to test now
 
 jobs:
